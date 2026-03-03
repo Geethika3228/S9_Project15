@@ -1,0 +1,39 @@
+/* Reset default spacing */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Root settings */
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+}
+
+/* Body styling */
+body {
+  min-height: 100vh;
+  background-color: #f8f9fa; /* Light Bootstrap gray */
+  font-family: inherit;
+}
+
+/* Links */
+a {
+  text-decoration: none;
+}
+
+/* Optional smooth button feel */
+button {
+  cursor: pointer;
+}
+
+/* Optional smooth transitions */
+.card {
+  transition: transform 0.2s ease-in-out;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+}
